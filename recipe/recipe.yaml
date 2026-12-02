@@ -1,6 +1,6 @@
 context:
   name: wigglystuff
-  version: "0.6.2"
+  version: "0.6.3"
   python_min: "3.11"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 7be55c2810d4dbb52ff9e6083460f0e6a3afa71c130938faa7e11c25c32dd54a
+  sha256: 7f41c1cddc0455855fb7762db21490a57bd5c182c577bdb7b7f5f3870ada013b
 
 build:
   noarch: python
